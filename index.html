@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/67fe3b632b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/logo1.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Services">Services</a></li>
+                <li><a href="#Portfolio">Portfolio</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars " onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>UI/UX Designer</p>
+            <h1>Hi, I'm <span>Shubham</span> <br>Khavale From Maharastra,Sangli.</h1>
+        </div>
+    </div>
+  </div>
+  <!----------------------------about------------------------------------>
+  <div id="About">
+    <div class="Container">
+        <div class="row">
+            <div class="About-col-1">
+                <img src="images/user.jpg" alt="user">
+            </div>
+            <div class="About-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I'm a passionate Full Stack Developer with a Bachelor’s degree in Computer Science from Shivaji University, Kolhapur. I specialize in building dynamic, responsive web applications using Java for both front-end and back-end development. As a fresher in the tech industry, I bring strong problem-solving skills, a hunger to learn, and a deep interest in developing scalable and efficient digital solutions.
+
+                    I enjoy working across the full software development lifecycle — from planning and designing to coding and deployment. My goal is to contribute to innovative projects, collaborate with skilled professionals, and continuously grow as a developer.
+                    
+                    Skills: Java, HTML, CSS, JavaScript, MySQL, Git, REST APIs
+                    Looking for: Entry-level opportunities in software development, internships, or collaborative tech projects.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('exprience')">Exprience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">   
+                        <ul>
+                            <li><span>UI/UX</span><br>designing Web/App interfaces</li>
+                            <li><span>Web Development </span><br>Web app Development</li>
+                            <li><span>App Development</span><br>building Android/ios app</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="exprience">
+                        <ul>
+                            <li><span>2025 - currunt</span><br>UI/UX Designing Training at ET Institute</li>
+                            <li><span>2023 - 2024</span><br>Team lead at StarApp LLc.</li>
+                            <li><span>2022 - 2023</span><br>UI/UX Design Executive at Coin digital Ltd.</li>
+                            <li><span>2021 - 2022</span><br>Intership at ekart eCommerce</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2025</span><br>UI/UX Designing Training at Et Institute.</li>
+                            <li><span>2025</span><br>BSC-CS from Willingdon college,Sangli.</li>
+                            <li><span>2024</span><br>Fullstack Web development Cource Complete.</li>
+                        </ul>
+                    </div>
+            </div>
+        </div>
+    </div>
+  </div>
+ <!----------------------------services------------------------------------>
+ <div id="Services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+                <p>Hi! I’m Shubham Kahavale, a Full Stack Developer with a passion for clean and functional web design. 
+                    I offer freelance web design services for anyone who needs a modern, responsive, and user-friendly website.</p>
+                    <a href="#">Learn More</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                <h2>UX/UI Design</h2>
+                <p>Hi! I’m Shubham Kahavale, a Full Stack Developer with a passion for clean and functional web design. 
+                    I offer freelance web design services for anyone who needs a modern, responsive, and user-friendly website.</p>
+                    <a href="#">Learn More</a>
+            </div>
+
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>App Development</h2>
+                <p>Hi! I’m Shubham Kahavale, a Full Stack Developer with a passion for clean and functional web design. 
+                    I offer freelance web design services for anyone who needs a modern, responsive, and user-friendly website.</p>
+                    <a href="#">Learn More</a>
+            </div>
+        </div>
+    </div>
+ </div>
+
+<div id="Portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work.png">
+                <div class="layer">
+                    <h3>Youtube-Video Player</h3>
+                    <p>The Web server connect you yo the telented people (ex.news updated) around the world.
+                        play videos on Youtube(Google).
+                    </p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work2.png">
+                <div class="layer">
+                <h3>Online-Mobile shopee</h3>
+                <p>
+                    Variables is a modern and responsive e-commerce platform designed to
+                     keep customers up to date with the latest tech products and accessories.
+                </p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="work">
+                <img src="images/work3.png">
+                <div class="layer">
+                <h3>College portal-for Student</h3>
+                <p>
+                    a digital platform designed to provide easy access to important information, 
+                    academic updates, and student resources.
+                </p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div>
+<!----------Contact---------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <div class="sub-title">Contact Me</div>
+                <p><i class="fa-solid fa-paper-plane"></i>khavales12@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i>+91 7559127365</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="Resume.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+            <form>
+                <input type="text" name="Name" placeholder="Your name" required>
+                <input type="email" name="email" placeholder="Your email" required>
+                <textarea name="Message" id=""  rows="6" placeholder="Your Message" ></textarea>
+                <button type="submit" class="btn btn2">Submit</button>
+            </form>
+
+            </div>
+            <div class="copyright">
+
+            </div>
+        </div>
+    </div>
+
+</div>
+
+  <script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+  </script>
+
+  <script>
+    var sidemenu = document.getElementById("sidemenu");
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+  </script>
+</body>
+</html> 
